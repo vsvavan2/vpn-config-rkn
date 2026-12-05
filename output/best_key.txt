@@ -1,1 +1,1 @@
-vless://18b91bec-1abf-45c0-bd06-f2c6ed22a125@bounded-crammed.video-streams.org:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=bounded-crammed.video-streams.org&type=ws&headerType=none&host=bounded-crammed.video-streams.org&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@cccc.88-02.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=cccc.88-02.kdns.fr&path=/nD2OP0o6gTVDnxlb&host=cccc.88-02.kdns.fr&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
