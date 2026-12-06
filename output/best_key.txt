@@ -1,1 +1,1 @@
-vless://33275620-4a54-4c21-b7e2-4297f07ee92d@cccc.88-02.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=cccc.88-02.kdns.fr&path=/nD2OP0o6gTVDnxlb&host=cccc.88-02.kdns.fr&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
