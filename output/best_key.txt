@@ -1,1 +1,1 @@
-vless://2e52995e-daf9-55cf-8040-117616f60ef5@8.6.112.0:443?security=tls&sni=pl1.v2less.site&type=ws&host=pl1.v2less.site&path=%2Fvless#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://ec7b8366-7003-4363-802a-9a08494ffc40@dd.044444444.xyz:443?encryption=none&security=tls&sni=dd.044444444.xyz&fp=chrome&alpn=h2&type=xhttp&host=dd.044444444.xyz&path=%2FBVWRU7lOr7NKhiOBSVT4CB1STf&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
