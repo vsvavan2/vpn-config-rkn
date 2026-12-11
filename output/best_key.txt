@@ -1,1 +1,1 @@
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=/ws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=res.plumstatic.com#🇺🇸239592 | ⚡️Telegram = t.me/v2ray_configs_pools
+vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@qqg.bsbb.cc:443?host=qqg.bsbb.cc&path=%2Fvless&security=tls&sni=qqg.bsbb.cc&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
