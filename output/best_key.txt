@@ -1,1 +1,1 @@
-vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@qqg.bsbb.cc:443?host=qqg.bsbb.cc&path=%2Fvless&security=tls&sni=qqg.bsbb.cc&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+vless://50414e45-4c5f-5a45-5553-3a16f3365f2c@45.194.53.197:443?path=/stream/PANEL_ZEUS/3a16f3365f2c&security=tls&encryption=none&insecure=0&host=exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev&type=ws&allowInsecure=0&sni=exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev#MTMVPN-510
