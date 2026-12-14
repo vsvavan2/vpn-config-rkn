@@ -1,20 +1,20 @@
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.9:443#kurdconfig
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#🇯🇵05 | ⚡Telegram =
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#[🇯🇵]t.me/ConfigsHub
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.46:5555#T.me/Vpn_Mafia 🇯🇵
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#🇯🇵242924 | ⚡️Telegram = t.me/SOSkeyNET
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555#T.me/Vpn_Mafia 🇯🇵
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#🇯🇵242819 | ⚡️Telegram = t.me/SOSkeyNET
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#برای اتصال دائمی جوین شو🫟 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#برای اتصال دائمی جوین شو🫟 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
+ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#🇪🇸01 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#🇪🇸02 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#🇪🇸03 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#🇪🇸03 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6WkVUNTlMRjZEdkNDOEtWdA==@5.188.181.201:9005#🇪🇸01 | ⚡Telegram = t.me/ex_proxies
 ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@5.188.181.201:9001#🇮🇷02 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#MTMVPN-308
+ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#🇪🇸03 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#🇪🇸02 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#🇪🇸01 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==@5.188.181.201:9027#🇪🇸01 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#🇪🇸01 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#🇪🇸03 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#مسابقه ی محله
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#kurdconfig
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#🇬🇧243589 | ⚡️Telegram = t.me/SOSkeyNET
+ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.220:8080#vpnbaz
