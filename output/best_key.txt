@@ -1,1 +1,1 @@
-vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?path=%2Fray&security=tls&encryption=none&insecure=0&host=20.94.203.228.nip.io&type=ws&allowInsecure=0&sni=20.94.203.228.nip.io#v2go%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%20257
+vless://69eb5502-0090-47be-a602-2c61c2074d93@199.232.78.159:443?encryption=none&security=tls&sni=firefox.com&insecure=0&allowInsecure=0&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=looabgermanyoijji.global.ssl.fastly.net#🇩🇪 𝐆𝐞𝐫𝐦𝐚𝐧𝐲
