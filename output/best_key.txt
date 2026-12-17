@@ -1,1 +1,1 @@
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast1.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=wikskz8rytdd.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#VEGAAS_VPN
+vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?type=ws&security=tls&path=/AXiiovrXQp&sni=lay-prairie-corporation-lines.trycloudflare.com&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
