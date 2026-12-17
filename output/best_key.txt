@@ -1,1 +1,1 @@
-vless://977bac99-33d4-408a-91f5-0ce737793a50@172.64.159.64:80?security=none&allowInsecure=0&encryption=none&type=ws&host=britain.vipserver14.workers.dev&path=/?ed=2048#🇬🇧 CxrolVPN
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast1.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=wikskz8rytdd.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#VEGAAS_VPN
