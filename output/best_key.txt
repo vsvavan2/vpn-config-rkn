@@ -1,1 +1,1 @@
-vless://ec613575-5972-41c9-a50f-9577bcd96ce3@rrr.260920-006.ccwu.cc:443?security=tls&type=xhttp&path=%2FNgInAz8EvgxBHueA9ne8tqLzLX&host=rrr.260920-006.ccwu.cc&packetEncoding=none&alpn=http%2F1.1&sni=rrr.260920-006.ccwu.cc&fp=android&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+vless://a521e547-0a42-48cd-96df-1d366585e303@r7.w-9.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=r7.w-9.de5.net&path=/hrdWLLa0AEM2Z8TnfVX2o&host=r7.w-9.de5.net&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
