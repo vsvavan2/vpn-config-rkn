@@ -1,5 +1,1 @@
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@95.177.109.36:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@158.173.197.6:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@158.173.140.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@79.127.141.110:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@158.173.197.15:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@178.208.179.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
