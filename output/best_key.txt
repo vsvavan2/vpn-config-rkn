@@ -1,1 +1,1 @@
-vless://03e379c4-3598-4741-a67f-3736b5c394d0@y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc:443?encryption=none&security=tls&sni=y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc&alpn=h2%2Chttp%2F1.1&type=xhttp&host=y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc&path=%2F8cmzT1ynu031eIgNw&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
+vless://f47c506e-9b4a-41ce-a07c-ef084c16468c@199.232.78.159:80?mode=auto&path=/xhttp&security=none&encryption=none&extra={"xPaddingBytes":"0"}&host=kabotar.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
