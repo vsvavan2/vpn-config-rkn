@@ -1,1 +1,1 @@
-vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228:443?encryption=none&security=tls&sni=20.94.203.228.nip.io&type=ws&host=20.94.203.228.nip.io&path=/ray#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Redmond%20%7C%20%5BBL%5D
+vless://9f0ae76a-6afb-4ac4-b545-1a25f01d594e@u7.000000805.kdns.fr:443?encryption=none&security=tls&sni=u7.000000805.kdns.fr&fp=chrome&alpn=h2&type=xhttp&host=u7.000000805.kdns.fr&path=%2FZDHKVKJ11njw4WRzm&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Buffalo%20%7C%20%5BBL%5D
