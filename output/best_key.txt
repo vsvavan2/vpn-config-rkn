@@ -1,1 +1,1 @@
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.19.229.21:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://2150219e-b4fa-461e-8d78-ff1db3f05184@f0.w-2.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=f0.w-2.de5.net&path=/ipoAYNPrIqf132Dj6oj9Ti&host=f0.w-2.de5.net&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
