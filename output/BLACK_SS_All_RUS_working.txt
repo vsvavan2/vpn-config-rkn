@@ -1,1 +1,1 @@
-trojan://426c7116-e852-419a-96da-2a431e965134@zhilegelian2.bpca2026.top:443?security=tls&sni=zhilegelian2.bpca2026.top&type=ws&path=%2Fimages&host=zhilegelian2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Yongjing%20%7C%20%5BBL%5D
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Xihu%20%7C%20%5BBL%5D
