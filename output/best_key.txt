@@ -1,1 +1,1 @@
-vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@r4.w-9.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=r4.w-9.de5.net&path=/l5YUGHnQnLgPRzcaFXTdTIk&host=r4.w-9.de5.net&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
+vless://InternetAzadRobot@fastly.com:80?mode=auto&path=/tofan&security=none&encryption=none&host=sv6tignal.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
