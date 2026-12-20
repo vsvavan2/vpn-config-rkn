@@ -1,1 +1,1 @@
-vless://78790a93-0651-4791-950d-11f9ced6b2c0@x1.000016.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=x1.000016.kdns.fr&path=/XGPPTLPOB596aqYX66up&host=x1.000016.kdns.fr&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Elk%20Grove%20Village%20%7C%20%5BBL%5D
+vless://f47c506e-9b4a-41ce-a07c-ef084c16468c@199.232.78.159:80?mode=auto&path=/xhttp&security=none&encryption=none&extra={"xPaddingBytes":"0"}&host=kabotar.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
