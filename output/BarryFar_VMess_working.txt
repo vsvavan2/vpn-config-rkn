@@ -1,1 +1,1 @@
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.99.82.25:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.91.106.143:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
