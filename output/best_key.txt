@@ -1,1 +1,1 @@
-vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@r2.w-9.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=r2.w-9.de5.net&path=/hrdWLLa0AEM2Z8TnfVX2o&host=r2.w-9.de5.net&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.7.70:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-110
