@@ -1,1 +1,1 @@
-vless://c8541f02-4efd-401d-beb7-dc017b12ee94@151.101.109.223:443?path=/&security=tls&encryption=none&insecure=1&host=pan1.global.ssl.fastly.net&type=ws&allowInsecure=1&sni=default.ssl.fastly.net#TEL;Father_vpn
+vless://386d67dc-bf88-49fd-a570-301cbb013a33@172.67.75.172:443?alpn=http%2F1.1&host=9t94roac1ew8n93sdrq.pages.dev&path=%2Fvl%2Fx1qQUZWxHs5IRVeRUjz7AteYS%3Fed%3D2560fp%3Dchrome&security=tls&sni=9t94roac1ew8n93sdrq.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
