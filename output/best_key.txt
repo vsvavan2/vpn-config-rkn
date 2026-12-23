@@ -1,1 +1,1 @@
-vless://386d67dc-bf88-49fd-a570-301cbb013a33@172.67.75.172:443?alpn=http%2F1.1&host=9t94roac1ew8n93sdrq.pages.dev&path=%2Fvl%2Fx1qQUZWxHs5IRVeRUjz7AteYS%3Fed%3D2560fp%3Dchrome&security=tls&sni=9t94roac1ew8n93sdrq.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+vless://ed189537-41de-4abe-9f8b-bb75d457722d@log.bpminecraft.com:8880?path=%2Fpyip%3DProxyIP.US.CMLiussss.net&security=none&encryption=none&host=lucky-cake-4f58.318-5ee.workers.dev&type=ws#%3E%3E%40outline_vpn%3A%3AUS
