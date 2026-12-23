@@ -1,1 +1,2 @@
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206TXpCa09XRmpOR0V5TkdRMU16SmlOZz09Ok5UTXdZalpqWkdZdE5HVXlNUzAwTVE9PQ@v75.zongse001.top:48037?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3Daws.amazon.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
