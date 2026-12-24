@@ -1,1 +1,1 @@
-vless://70bd7e36-518b-4ff7-a185-9085d220bdda@dry-snow-82af.xncncnxnnsnz.workers.dev:8443?type=ws&security=tls&fp=chrome&host=dry-snow-82af.xncncnxnnsnz.workers.dev&allowInsecure=0&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+vless://InternetAzadRobot@fastly.com:80?mode=auto&path=/tofan&security=none&encryption=none&host=sv6tignal.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
