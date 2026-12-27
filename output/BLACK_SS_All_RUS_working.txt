@@ -1,2 +1,2 @@
-trojan://wczsjd7JJitMfGASCiRrQg%3D%3D@43.174.246.31:443?security=tls&type=ws&sni=i.jiecs.top&path=%2Fws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%B3%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+trojan://wczsjd7JJitMfGASCiRrQg%3D%3D@43.174.246.31:443?security=tls&type=ws&sni=i.jiecs.top&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%28Central-Alameda%29%20%7C%20%5BBL%5D
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?security=tls&sni=iikk.j7qe.47mb.a.rros.cc&insecure=1&allowInsecure=1&fp=chrome&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Taipei%20%7C%20%5BBL%5D

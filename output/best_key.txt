@@ -1,1 +1,1 @@
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@barbered-mattocks.video-streams.org:443?type=ws&security=tls&sni=barbered-mattocks.video-streams.org&fp=chrome&host=barbered-mattocks.video-streams.org&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://InternetAzadRobot@fastly.com:80?mode=auto&path=/tofan&security=none&encryption=none&host=sv6tignal.global.ssl.fastly.net&type=xhttp#TEL;Father_vpn
