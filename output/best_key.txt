@@ -1,1 +1,1 @@
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=chrome&type=ws&path=%2Fws&host=piracy-android.video-streams.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?type=ws&path=%252Fws&host=piracy-android.video-streams.org&security=tls&sni=piracy-android.video-streams.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
