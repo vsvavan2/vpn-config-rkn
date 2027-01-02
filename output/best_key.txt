@@ -1,1 +1,1 @@
-trojan://e20fd145-65f1-4aa3-96be-da0524bbb16e@us003.421421.xyz:20230?security=tls&allowInsecure=1&sni=www.alibaba.com&type=ws&host=&path=%252F&fp=&alpn=#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Boardman%20%7C%20%5BBL%5D
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?security=tls&sni=abibas.nl.eu.org&fp=&type=ws&path=/l33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&packetEncoding=xudp&encryption=none#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bissen%20%7C%20%5BBL%5D
