@@ -1,1 +1,1 @@
-vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?security=tls&sni=abibas.nl.eu.org&fp=&type=ws&path=/l33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&packetEncoding=xudp&encryption=none#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bissen%20%7C%20%5BBL%5D
+vless://90e2a611-00c9-48b5-b101-7e0fc7a77438@140.248.149.242:443?encryption=none&security=tls&sni=anecdotal-part.video-streams.org&fp=chrome&type=ws&host=anecdotal-part.video-streams.org&path=/ws&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
